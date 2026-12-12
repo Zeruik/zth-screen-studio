@@ -1,3 +1,11 @@
+# 3.1.0 · Studio Lab
+
+屏幕验证台新增多屏对照。选页面和迁移策略，比较尺寸、文字溢出和交互区域，检查后再调整工程。
+
+Compare page layouts across displays and migration modes. Review text overflow and touch targets before editing the project.
+
+[Release](https://github.com/Zeruik/zth-screen-studio/releases/tag/v3.1.0) · SHA256SUMS.txt
+
 # 3.0.1 维护记录与后续计划
 
 3.0.1 已发布：[Release](https://github.com/Zeruik/zth-screen-studio/releases/tag/v3.0.1)。发布标签提交：`7792117273078e89429cc25633c67406a8812d6e`。本文件是发布后的文档更新；精确构建输入请使用发布标签。

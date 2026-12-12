@@ -1,4 +1,18 @@
-# ZTH Screen Studio 3.0.1
+# ZTH Screen Studio 3.1.0
+
+## [3.1.0 · Studio Lab](https://github.com/Zeruik/zth-screen-studio/releases/tag/v3.1.0)
+
+屏幕验证台新增多屏对照。选页面和迁移策略，比较尺寸、文字溢出和交互区域，检查后再调整工程。
+
+Compare page layouts across displays and migration modes. Review text overflow and touch targets before editing the project.
+
+升级前请先导出备份。实验使用本地教学数据，不能代替实物验收。
+
+Back up your projects before upgrading. Teaching simulations do not certify hardware.
+
+**理工阿白菌 / TechABJ · 赋形造物工作室**
+
+---
 
 从多页界面设计，到可编译 ESP32 显示工程。
 
