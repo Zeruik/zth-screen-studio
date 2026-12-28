@@ -1,6 +1,6 @@
 {
   "product": "screen-studio",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "files": [
     {
       "path": ".gitattributes",
@@ -14,8 +14,8 @@
     },
     {
       "path": ".github/workflows/portable-regression.yml",
-      "size": 957,
-      "sha256": "7f60b23d0239aaa3d87f72ace4a3be964eeb5133b0763e42db789fd6e2c46e08"
+      "size": 984,
+      "sha256": "cc836e0ca08aba6d8a0acd640c2d7a9602a84a7651d0fc15030f638cdeb1ed0a"
     },
     {
       "path": ".github/workflows/publish-release.yml",
@@ -34,8 +34,8 @@
     },
     {
       "path": "APP-FILES.json",
-      "size": 654,
-      "sha256": "7b30d7081b3dc4edf34b5d3bfb4160bb793529e2b2a5abe54c968d4f3aee16d6"
+      "size": 694,
+      "sha256": "82bef11702f4ee8747408f30c18f5594edf7b6ccbb6514797b4e264030b03a71"
     },
     {
       "path": "CI-ACTIONS.json",
@@ -49,13 +49,13 @@
     },
     {
       "path": "NEXT-RELEASE.md",
-      "size": 1582,
-      "sha256": "8015c637d6b4a1529ea656db70a5786e0d82228991ca8ee300d74026d24ee7c0"
+      "size": 1904,
+      "sha256": "98a39f1e4181b0ca784fadb5c7f64d9b2211805066b0641180b4b339ed6ad39e"
     },
     {
       "path": "README.md",
-      "size": 8917,
-      "sha256": "645ccfd9dc54000138235d99e7f8ab7e5df9bd9c3ef5fb63d3a44dd365740492"
+      "size": 9453,
+      "sha256": "56a30b20b52bfac7c3236e58c4bbc56d2a5bf101082f353ac372175c36a7a574"
     },
     {
       "path": "THIRD-PARTY.md",
@@ -94,8 +94,8 @@
     },
     {
       "path": "build-product.cjs",
-      "size": 16870,
-      "sha256": "5b2eeee76127bb0175aa27c4ef52dde61724f296030102b34fd1d62f9ba539b1"
+      "size": 16904,
+      "sha256": "455d92b98104066539f012339df5543f846644f31bacf86fc1bfc26b031a8884"
     },
     {
       "path": "build-release.cjs",
@@ -124,8 +124,8 @@
     },
     {
       "path": "core.js",
-      "size": 31292,
-      "sha256": "401a31dc2ed0da62f9c88d208be77b828b9a463d068332e9ee5988fa1d1a5bb4"
+      "size": 31965,
+      "sha256": "168dbbc3a6d41c65666f92d1becccd458f05d7878e9bd3cc8562a14d3f0b9714"
     },
     {
       "path": "cross-platform.cjs",
@@ -184,8 +184,8 @@
     },
     {
       "path": "index.html",
-      "size": 1132,
-      "sha256": "006d45cd11e232c893cf284b7c2fef4c92cfa037274797a16cace9af71421de1"
+      "size": 1208,
+      "sha256": "06364229534b8d67776463765490b7befd25b96a80f7a4c846a1614f60315c29"
     },
     {
       "path": "installer-template.cjs",
@@ -195,7 +195,17 @@
     {
       "path": "package.json",
       "size": 156,
-      "sha256": "ae99b875afc63762332a8567d4db36186f33110d4e052e5e2ede566b04e6c00f"
+      "sha256": "9ef7497d0597f6112b21521528537369c1613099ae78acf84ab297e58b91013e"
+    },
+    {
+      "path": "pick-labels.js",
+      "size": 5339,
+      "sha256": "cf8fb6abdc88bdcbe7097d168c36a8dee479166b8ecbd8f9b4d7b1a4e7141667"
+    },
+    {
+      "path": "pick-screen.js",
+      "size": 5751,
+      "sha256": "bcd321333487f0dc56676ca2be87ff26a13cc91a4462191b4e0e75cf99768884"
     },
     {
       "path": "platform.cjs",
@@ -210,7 +220,7 @@
     {
       "path": "product.json",
       "size": 617,
-      "sha256": "fa348bc61229cfc47c87d6d5b01ad917f7daefd4dba2db0df63a7a36c13d2d98"
+      "sha256": "71489e8ad2dce2a16905f4c255247329503ef2f5968f9c422bf57fb8f54e5561"
     },
     {
       "path": "profile-directory.cjs",
@@ -219,8 +229,8 @@
     },
     {
       "path": "publish-release.cjs",
-      "size": 9589,
-      "sha256": "920b4db98a08593732b6cb28fd57c3f76baaf4d55e19a04324cdfd824b8e1ceb"
+      "size": 9531,
+      "sha256": "c94413a658e7784071eac8a2b9f3e90054a4da127b57b74ae323eb1ef554c258"
     },
     {
       "path": "qa-native-platform.cjs",
@@ -268,6 +278,11 @@
       "sha256": "95abc90022494b7388806dc0126f623569bbf32c580c4733619cdd421691d693"
     },
     {
+      "path": "qa/pick.cjs",
+      "size": 1190,
+      "sha256": "3977b9bca897058fd034de05e4ac5d44c8512257d502ca8d04a8b0869e8e8e4d"
+    },
+    {
       "path": "qa/studio-tools.cjs",
       "size": 1257,
       "sha256": "8cd01064e99e043eec2470beac7d26e1e8f61a04170024248ffe454465f0e2c7"
@@ -299,8 +314,8 @@
     },
     {
       "path": "screen-workflow.js",
-      "size": 4023,
-      "sha256": "adfc892df88bdd616e7deaa80ecc39a58c7743cae900931f4a88c4214f421194"
+      "size": 4099,
+      "sha256": "6aa16943f5c4198a6607a8b379c1ee482a3a7a5155ec8abba64ae9a35cc21772"
     },
     {
       "path": "studio-tools.css",

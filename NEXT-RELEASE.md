@@ -1,3 +1,11 @@
+# 3.2.0 · Studio Lab
+
+视觉分拣屏可载入 ZTH-pick.json，生成五页可编辑项目、动态绑定和串口示例。
+
+Import a ZTH-pick.json ticket and create five editable pages with live bindings and serial examples.
+
+[Release](https://github.com/Zeruik/zth-screen-studio/releases/tag/v3.2.0) · SHA256SUMS.txt
+
 # 3.1.0 · Studio Lab
 
 屏幕验证台新增多屏对照。选页面和迁移策略，比较尺寸、文字溢出和交互区域，检查后再调整工程。

@@ -1,4 +1,18 @@
-# ZTH Screen Studio 3.1.0
+# ZTH Screen Studio 3.2.0
+
+## [3.2.0 · Studio Lab](https://github.com/Zeruik/zth-screen-studio/releases/tag/v3.2.0)
+
+视觉分拣屏可载入 ZTH-pick.json，生成五页可编辑项目、动态绑定和串口示例。
+
+Import a ZTH-pick.json ticket and create five editable pages with live bindings and serial examples.
+
+升级前请先导出备份。实验使用本地教学数据，不能代替实物验收。
+
+Back up your projects before upgrading. Teaching simulations do not certify hardware.
+
+**理工阿白菌 / TechABJ · 赋形造物工作室**
+
+---
 
 ## [3.1.0 · Studio Lab](https://github.com/Zeruik/zth-screen-studio/releases/tag/v3.1.0)
 

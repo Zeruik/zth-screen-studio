@@ -26,5 +26,7 @@
   "desktop/platform.cjs",
   "desktop/window-preferences.cjs",
   "desktop/profile-directory.cjs",
-  "desktop/icon.ico"
+  "desktop/icon.ico",
+  "pick-screen.js",
+  "pick-labels.js"
 ]
